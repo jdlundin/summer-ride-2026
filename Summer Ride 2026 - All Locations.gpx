@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Claude" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<metadata><name>Summer Ride 2026 - Nan Loop All Locations</name></metadata>
+<wpt lat="18.133797750061294" lon="100.15700010838914">
+<name>Phrae - Baanthep Antique Homestay (approx.)</name>
+<desc>[Accommodation] 900-1450 THB, Booking 9.1-9.2 (211 rev). 40+ yr teak house packed with antiques, famed breakfast, #1 of 16 specialty lodging in Phrae. APPROXIMATE LOCATION - could not confirm an exact pin via Google Maps or web search; placed at best-estimate coordinates. Verify in Google Maps before navigating.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.141806" lon="100.14251">
+<name>Phrae - Gingerbread House Bed and Breakfast Phrae</name>
+<desc>[Accommodation] 800-950 THB, TA 4/5, #4 of 16. Renovated teak "gingerbread" house doubling as an art gallery; bikes provided. Verified via TripAdvisor address (94/1 Charoenmueang Rd) - same site as the Gingerbread House Gallery and Cafe.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.1373008" lon="100.2206287">
+<name>Phrae - SuanGlangNa Homestay Phrae</name>
+<desc>[Accommodation] ~1500 THB, TA 5.0/5 (13 rev). Set amid rice fields ~15 min / 22 km from downtown Phrae (further out than a first pass suggested), open mountain views. Verified via official site (suanglangna.com), 9/2 Moo 9, Tambon Suan Khuan.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.137661" lon="100.145564">
+<name>Phrae - Mee Bed and Breakfast Phrae</name>
+<desc>[Accommodation] 700-1200 THB, TA 4.9/5 (16 rev). Small, highly personal B&amp;B; complimentary coffee-and-banana welcome. Verified via Wanderlog geocode, 16 Rat Damnoen Rd.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.149192" lon="100.148156">
+<name>Phrae - Maeyom Palace Hotel Phrae</name>
+<desc>[Accommodation] 600-750 THB, TA 3/5, Booking 8.1 (644 rev). Largest established hotel in town, Lanna-style, pool &amp; restaurant. Verified via the hotel's own published GPS coordinates.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.126322056168622" lon="100.15305270867553">
+<name>Phrae - Riverside Rimyom Phrae (approx.)</name>
+<desc>[Restaurant] TA 5.0. Thai/Vietnamese on a riverside terrace over the Yom River; sunset spot. APPROXIMATE LOCATION - address found (131 Mu4, Yantarakitkosol Rd) but no coordinate pin confirmed. Verify in Google Maps before navigating.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="18.13774" lon="100.13878">
+<name>Phrae - Hom 2493 Restaurant Phrae</name>
+<desc>[Restaurant] TA 4.5 (6 rev). Traditional northern Thai in a homely old-Phrae teak house with shady garden. Verified via TripAdvisor geo-data, 102 Rop Mueang Rd.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="18.143888" lon="100.14166">
+<name>Phrae - Pan Chai Restaurant Phrae</name>
+<desc>[Restaurant] TA 4.3 (38 rev). Classic khao soi &amp; satay, budget-friendly local favourite. Verified via TripAdvisor geo-data, 2 Ratdamnoen Rd.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="18.141806" lon="100.14251">
+<name>Phrae - Gingerbread House Gallery and Cafe Phrae</name>
+<desc>[Coffee Shop] TA 4.1 (63 rev). Teak-wood building with herb garden; doubles as art gallery (same site as the Gingerbread House B&amp;B). Verified via TripAdvisor geo-data.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="18.136712216327442" lon="100.15197171788665">
+<name>Phrae - Le Kong Kao Cafe de Phraeris (approx.)</name>
+<desc>[Coffee Shop] Vintage cafe in a historic Sino-colonial old-town building with lanterns and antiques, near Kad Kong Kao walking street. APPROXIMATE LOCATION - address found (89 Kham Lue Rd) but no coordinate pin confirmed. Verify in Google Maps before navigating.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="18.31379233" lon="100.71848237">
+<name>Na Noi - Huen Fai Mae-Jampee Na Noi (approx.)</name>
+<desc>[Accommodation] 500-650 THB, Google 4.3 (296 rev). Guesthouse + restaurant/bar; most substantively-reviewed option in Na Noi. APPROXIMATE LOCATION - address (35 Moo 1) suggests this anchor on Hwy 1026 is roughly right, but no exact pin confirmed. Verify in Google Maps before navigating.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.31422614" lon="100.70482951">
+<name>Na Noi - Rueanmai Resort Na Noi (approx.)</name>
+<desc>[Accommodation] from ~500 THB, TA 4.5 (2 rev). Stilt cottages over water amid rice fields; ~30 min from Doi Samer Dao. APPROXIMATE LOCATION - address found (178/182 Moo 1, Tambon Sathan) but no coordinate pin confirmed. Verify in Google Maps before navigating.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.32205" lon="100.712975">
+<name>Na Noi - Ouidee Resort Na Noi Nan</name>
+<desc>[Accommodation] 850-950 THB, TA 5.0 (1 rev). ~15 min from Doi Samer Dao; attentive owners. Verified via Travelmyth listing, 453 Moo.1 Narab.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.3273301" lon="100.7287822">
+<name>Na Noi - Nanoi Resort</name>
+<desc>[Accommodation] ~600-900 THB (est.), TA 3.0 (2 rev). Small lodge, mountain views, Thai breakfast. Verified via embedded Google Maps link on a local Nan travel-guide page, 432 Moo 1.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.3140" lon="100.7170">
+<name>Na Noi - Sai Nan Resort Na Noi (approx.)</name>
+<desc>[Accommodation] price not published; no reviews yet but carries a "Travelers' Choice" badge. 8-room couples/honeymoon resort - book with caution given no verified reviews and no locatable map presence. APPROXIMATE LOCATION - Na Noi town-center estimate; no map pin found anywhere. Verify in Google Maps before navigating.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.31379233" lon="100.71848237">
+<name>Na Noi - Huen Fai Mae-Jampee Restaurant Na Noi (approx.)</name>
+<desc>[Restaurant] Open-air restaurant/bar behind the guesthouse; big portions, lively. Same site as the Huen Fai Mae-Jampee guesthouse above - see that entry for location notes.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="18.3255002" lon="100.7163001">
+<name>Na Noi - The Tree Cafe and Resort Na Noi</name>
+<desc>[Restaurant] Timber restaurant over rice paddies; Thai/Isaan food (word-of-mouth via GT-Rider). Verified via Google Maps place pin.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="18.3761166" lon="100.8273546">
+<name>Na Noi - Doi Samer Dao Viewpoint Na Noi</name>
+<desc>[Coffee Shop] Basic coffee stall at the sunrise/sea-of-clouds viewpoint - go for the view, not the coffee. Verified via Google Maps place pin (opens ~8am).</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="18.3034893" lon="100.7530011">
+<name>Na Noi - Sao Din Earth Pillars Na Noi</name>
+<desc>[Landmark] Eroded sandstone/earth-pillar valley; Na Noi's iconic rock formation site with entrance and walkways, a Day 1 backup/rain-stop highlight. Verified via Google Maps listing.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+<wpt lat="18.778050" lon="100.775458">
+<name>Nan - Pukha Nanfa Hotel Nan</name>
+<desc>[Accommodation] 1500-4000 THB, 9.1/10 (669 rev). 80-yr restored teak building in the historic center, walk to Wat Phumin. Verified via Hotels.com/Booking.com address.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.781242" lon="100.779766">
+<name>Nan - Nan Boutique Hotel</name>
+<desc>[Accommodation] 1000-1500 THB, TA 4.3/5 (86 rev). Landscaped compound in downtown Nan, quiet despite central location. Verified via Thailandee.com listing address.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.835207" lon="100.802115">
+<name>Nan - Nan de Panna (approx.)</name>
+<desc>[Accommodation] 1700-1800 THB, TA 4.9/5 (19 rev). Riverside retreat 9 km out; bamboo huts to Lanna rooms, free kayaks, hot tub. APPROXIMATE LOCATION - could not confirm an exact pin beyond the prior anchor. Verify in Google Maps before navigating.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.787400" lon="100.791227">
+<name>Nan - Ban Rim Nam Riverside Resort Nan</name>
+<desc>[Accommodation] 2000-2400 THB, TA 5.0/5, #8 of 62 B&amp;Bs. 9-room resort directly on the Nan River bank. Verified via Wanderlog listing pin - note Wat Phra That Chang Kham itself is actually in the old-town center ~1.5 km away, despite the guide describing the resort as "near" it.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.770133" lon="100.773274">
+<name>Nan - Bunrapee House Nan (approx.)</name>
+<desc>[Accommodation] 350-650 THB. Rice-field homestay ~4 km out from downtown Nan; strong Booking.com feedback. APPROXIMATE LOCATION - could not confirm an exact pin beyond the prior anchor. Verify in Google Maps before navigating.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="18.778550" lon="100.783676">
+<name>Nan - Huen Chao Nang Restaurant Nan</name>
+<desc>[Restaurant] TA 4.0 (45 rev). Open-air riverside dining, best at sunset; Northern Thai menu. Verified via TripAdvisor geo-data.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="18.780839" lon="100.779804">
+<name>Nan - Huan Puka Restaurant Nan</name>
+<desc>[Restaurant] TA 4.5 (17 rev). Traditional teak house wrapped in garden greenery; standout nam prik ong. Verified via Wanderlog listing pin (listed as "Huean Phukha").</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="18.791733" lon="100.790253">
+<name>Nan - Suriya Garden Restaurant Nan</name>
+<desc>[Restaurant] TA 4.0 (17 rev). Garden setting with river views. Verified via Wanderlog listing pin.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="18.787190" lon="100.784252">
+<name>Nan - Erabica Coffee Nan</name>
+<desc>[Coffee Shop] Restored antique Thai mansion with garden; own-plantation beans from 1400m. The most-recommended coffee spot in town. Verified via Wanderlog listing pin.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="18.789778" lon="100.770370">
+<name>Nan - Heunhungtor Coffee Nan</name>
+<desc>[Coffee Shop] TA 4.6, #1 of 8 cafes in Nan. Open-air teak cafe with drip-coffee lab, water features, peacock aviary. Verified via TripAdvisor geo-data.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="18.774669" lon="100.771592">
+<name>Nan - Wat Phumin Nan</name>
+<desc>[Landmark] Nan's most famous temple (16th century), cruciform assembly hall with celebrated murals, in the historic old-town center. Verified via Wikidata/Wikipedia coordinates.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+<wpt lat="18.776226" lon="100.772026">
+<name>Nan - Wat Phra That Chang Kham Nan</name>
+<desc>[Landmark] Historic Sukhothai-style chedi temple ("Wat Chang", the elephant temple) opposite the National Museum in downtown Nan. Verified via Wikidata coordinates.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+<wpt lat="19.152784" lon="101.154008">
+<name>Bo Klua - Boklua View Resort</name>
+<desc>[Accommodation] 1150-3000+ THB, TA 4.2 (87 rev). Valley's flagship - wooden chalets up a hillside garden; "best breakfast in Nan." Verified via official site (bokluaview.com), 209 Moo 1, Ban Bo Luang, Bo Kluea Tai, ~0.3 mi west of the village center.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.1552957" lon="101.1572653">
+<name>Bo Klua - Imsuk (na) Bo Klua</name>
+<desc>[Accommodation] ~1500 THB. Rustic huts, geodesic domes and a "Tarzan house" among forest, mountain and stream; walk to village shops. Verified via Google Maps place pin.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.0910498" lon="101.1511209">
+<name>Bo Klua - Panakluea Cottage and Crafts Bo Kluea</name>
+<desc>[Accommodation] ~1400 THB, Booking 9.0/10 (62 rev). Small 3-room craft-focused property in a rural field/mountain setting, in Bo Kluea Tai. Verified via Google Maps place pin.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.1953665" lon="101.2012184">
+<name>Bo Klua - Sapan Seaview Bo Kluea</name>
+<desc>[Accommodation] 1400-1800 THB. Hillside cottages/domes overlooking rice fields and mountains near Sapan village. Verified via Google Maps place pin (transliterated "สะปันซีวิว").</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.1464775" lon="101.1522373">
+<name>Bo Klua - Lomhaijai Homestay Bo Kluea</name>
+<desc>[Accommodation] ~2500 THB. Riverside retreat on the Mang River in teakwood, rice-field and mountain surrounds. Verified via Google Maps place pin (exact name match).</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.091446" lon="101.155044">
+<name>Bo Klua - Khao Soi Bo Kluea Restaurant</name>
+<desc>[Restaurant] TA 5.0, #1 of 6 in town. Family khao soi recipe refined over 20 yrs; open mountain views, in Bo Kluea Tai. Verified via Wongnai listing coordinates.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.083491" lon="101.153421">
+<name>Bo Klua - Sapa Bokluea Bar and Bistro</name>
+<desc>[Restaurant] TA 5.0 (6 rev). "Million-baht views with coffee for tens of baht." Verified via Wongnai listing coordinates.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.152784" lon="101.154008">
+<name>Bo Klua - Pong Sa Restaurant Bo Klua</name>
+<desc>[Restaurant] TA 4.2 (13 rev). Overlooks mountains/river; breakfast singled out as the province's best. Same site as Boklua View Resort, confirmed via the resort's official site.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.188762" lon="101.200414">
+<name>Bo Klua - Yud Vela Cafe Bo Kluea</name>
+<desc>[Coffee Shop] Google 4.5. Perched for the morning "sea of fog" with mountain backdrop, near Sapan village. Verified via Google Maps / cafe website address match.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.0814209" lon="101.1509459">
+<name>Bo Klua - EGAO Cafe Bo Kluea</name>
+<desc>[Coffee Shop] Small Japanese-styled cafe beside a stream amid rice fields, in Bo Kluea Tai. Verified via Google Maps place pin.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.1503085" lon="101.1549319">
+<name>Bo Klua - Bo Kluea Salt Wells</name>
+<desc>[Landmark] Historic communal rock-salt wells that give Bo Kluea village its identity and name; still hand-worked today. Verified via Google Maps listing.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+<wpt lat="19.1781871" lon="100.9129462">
+<name>Pua - HOMU Villa Pua</name>
+<desc>[Accommodation] 1300-1800 THB, Booking 8.8/10 (38 rev). Minimalist villa, private balconies facing the mountains; pool. Verified via Google Maps place pin.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.1758678" lon="100.9208821">
+<name>Pua - 29 Healing Space Pua Nan</name>
+<desc>[Accommodation] ~1520 THB, 9.7/10 (small sample, 3 rev). 4-room minimalist guesthouse, garden/mountain-facing balconies near old town. Verified via Wongnai listing.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.2178262" lon="100.9449757">
+<name>Pua - KheangKhangKhao Pua Nan</name>
+<desc>[Accommodation] ~1600 THB, 9.0/10 (40 rev). Wooden cottages built for panoramic mountain and sunrise views, near Doi Sakad. Verified via Google Maps pin (Wongnai review share link).</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.17511" lon="100.921167">
+<name>Pua - Pua Panorama Resort Nan</name>
+<desc>[Accommodation] ~890 THB, Agoda 9.2/10 (748 rev). Best-reviewed resort by volume; loft rooms in rice fields with misty-morning views. Verified via Holiwise.com aggregated listing.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.176842" lon="100.912829">
+<name>Pua - Cocoa Valley Resort Pua Nan</name>
+<desc>[Accommodation] ~1176 THB (std. rooms). Genuine Doi Phu Kha mountain views + on-site cocoa cafe; some road noise reported. Verified via Wongnai listing.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.17716422459443" lon="100.92139531739208">
+<name>Pua - Beung Pua Cafe and Beds (approx.)</name>
+<desc>[Restaurant] TA 5.0 (13 rev), #4 of 12. Garden setting, "super views" from every seat. APPROXIMATE LOCATION - could not confirm an exact pin beyond the prior anchor. Verify in Google Maps before navigating.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.179845" lon="100.915392">
+<name>Pua - Little La Cuisine Pua</name>
+<desc>[Restaurant] TA 4.6/Google 4.4. Italian/French, cordon-bleu chef-owner; cozy courtyard rather than vista. Verified via Wongnai listing.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.164642" lon="100.925957">
+<name>Pua - Krua Linda Pua Nan</name>
+<desc>[Restaurant] TA 5.0, #7 of 12. Local Thai - river-fish curry, herb fried chicken. Verified via Wongnai listing.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.17493" lon="100.92151">
+<name>Pua - Na Khao Rao Nan Paam Gaffae Pua</name>
+<desc>[Coffee Shop] The archetypal Pua cafe: two-story wooden house on stilts amid rice fields, 360-degree mountain view, swing for photos. Verified via the Pua municipal tourism directory map listing.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.145811" lon="100.940491">
+<name>Pua - Bantailue Cafe Pua Nan</name>
+<desc>[Coffee Shop] TA 4.4 (41 rev), #2 in Pua. Open salas in a working farm field with grazing animals - "best scenic coffee shop in Nan" per one reviewer. Verified via Wongnai listing.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.2641434" lon="101.0016527">
+<name>Pua - Sakad Coffee Pua Nan</name>
+<desc>[Coffee Shop] On Doi Sakad near the Doi Phu Kha approach; 360-degree layered-mountain panorama, famous for sunset. Verified via Wongnai listing, corroborated by Wanderlog/Google Places.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.199778" lon="101.080314">
+<name>Pua - Doi Phu Kha National Park Visitor Center</name>
+<desc>[Landmark] Park headquarters/entrance near Pua; gateway to rhododendron forest, caves and rare flora. Verified via thainationalparks.com.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+<wpt lat="19.51674" lon="100.29300">
+<name>Chiang Kham - Chiang Kham Grand Villa</name>
+<desc>[Accommodation] ~1500 THB (sometimes lower), TA 4.0 (12 rev). 49 rooms among rice fields with mountain views on town's edge. Verified via Booking.com/Expedia listing.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.514897" lon="100.298374">
+<name>Chiang Kham - Rico Resort Chiang Kham</name>
+<desc>[Accommodation] 2300-2700 THB, TA 4.4 (~43 rev). Foreigner-run countryside resort, pool + tennis court. Verified via hotel aggregator listing.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.535096" lon="100.294198">
+<name>Chiang Kham - Chiang Kham Tilue Resort</name>
+<desc>[Accommodation] ~500 THB. 16-room garden resort, quiet alley, 5 min from Wat Nantaram. Verified via Travelmyth.com (Booking.com-sourced coordinates).</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.511001" lon="100.270960">
+<name>Chiang Kham - HomeandHomestay Chiang Kham</name>
+<desc>[Accommodation] ~600-1000 THB (est.), TA 5.0 (4 rev). Small family-run organic-farm homestay, limited but perfect reviews. Verified via Travelmyth.com listing.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.525484" lon="100.302917">
+<name>Chiang Kham - Away Chiang Kham Villas</name>
+<desc>[Accommodation] price not confirmed, TA 5.0 (1 rev). Boutique villa-style rice-field retreat - treat as a discovery pick, verify before relying on it. Verified via HotelsThaiLoc.com listing.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.517938" lon="100.306108">
+<name>Chiang Kham - Baan Phuean Him Lao Restaurant Chiang Kham</name>
+<desc>[Restaurant] Repeatedly named "best restaurant in Chiang Kham district" by local food pages; garden/nature setting near Wat Bunnark. Verified via Google Maps pin.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.525186231371315" lon="100.29792684827353">
+<name>Chiang Kham - Boom Boom Suki Kata Phu Doi Chiang Kham (approx.)</name>
+<desc>[Restaurant] TA 5.0. Thai suki/hot-pot. APPROXIMATE LOCATION - could not confirm an exact pin beyond the prior anchor. Verify in Google Maps before navigating.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.515033" lon="100.277836">
+<name>Chiang Kham - The Corner Cafe Chiang Kham</name>
+<desc>[Coffee Shop] Town's landmark cafe, wooden-deck seating over a garden/water feature. Verified via Wongnai listing.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.501508" lon="100.456326">
+<name>Chiang Kham - Pha Kham Cafe Chiang Kham</name>
+<desc>[Coffee Shop] Countryside cafe with a large cliff view and open mountain/rice-field views, popular for sunset; located in Ban Pang Tham, well east of the main town (a real distance, not a geocoding error - independently confirmed). Verified via Google Maps pin.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.528333" lon="100.302778">
+<name>Chiang Kham - Wat Nantaram Chiang Kham</name>
+<desc>[Landmark] All-teak Tai Lue-style temple, cultural landmark of Chiang Kham's old town and the Tai Lue market area. Verified via Wikidata coordinates.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+<wpt lat="19.863832" lon="100.45176">
+<name>Phu Chi Fa - Phu Plai Fah Resort</name>
+<desc>[Accommodation] from ~1700 THB (incl. 2 meals), TA 4.0, #1 B&amp;B. Intimate homestay with home-cooked breakfast/dinner; "fantastic hostess." Verified via booking aggregator (JSON-LD geo data).</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.8621159" lon="100.4503007">
+<name>Phu Chi Fa - Maanfah Hill Resort Phu Chi Fa</name>
+<desc>[Accommodation] from ~1200 THB. Houses cascading down the cliff slope for panoramic sea-of-mist views. Verified via Google Maps place pin.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.8111" lon="100.435976">
+<name>Phu Chi Fa - Ukrist Farm Hill Resort Phu Chi Fa</name>
+<desc>[Accommodation] from ~1700 THB. Nature-focused resort, on-site cafe, notable sunset views. Verified via Google Maps pin (resort/forum share link).</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.835978" lon="100.4369057">
+<name>Phu Chi Fa - Chill Chill Camp Phu Chi Fa</name>
+<desc>[Accommodation] from ~1000 THB. Dome-tent glamping on a hilltop with morning mist views. Verified via Google Maps place pin.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.8365714" lon="100.4378509">
+<name>Phu Chi Fa - Nara View Phu Chi Fa</name>
+<desc>[Accommodation] from ~2900 THB. "Million-baht view" dome rooms + cafe; splurge if the photo-op is the priority. Verified via Google Maps place pin.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.847666" lon="100.440822">
+<name>Phu Chi Fa - Aoy Pochana Restaurant Phu Chi Fa</name>
+<desc>[Restaurant] Called "the #1 restaurant in Phu Chi Fa" on the GT-Rider motorcycle forum; large, inexpensive Thai portions with sunset/mountain-view terrace. Verified via Wongnai listing.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.922254" lon="100.5026562">
+<name>Phu Chi Fa - Ban Chomdoi Resort Pha Tang</name>
+<desc>[Restaurant] Resort restaurant noted for "stunning views of the mountains," near Doi Pha Tang. Verified via Google Maps place pin.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.6142125" lon="100.0705063">
+<name>Phu Chi Fa - Kwai Chompoo Pink Buffalo Coffee Thoeng</name>
+<desc>[Coffee Shop] Halfway stop on the Chiang Rai-Thoeng road; famous for its pink albino water buffaloes, fresh Arabica, valley views. Verified via Google Maps place pin.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.8365714" lon="100.4378509">
+<name>Phu Chi Fa - Nara View At Phu Chi Fa Cafe</name>
+<desc>[Coffee Shop] Dome-shaped terrace, one of the most photographed "million-baht view" coffee spots directly at the summit - same site as the Nara View hotel above. Verified via the same Google Maps pin.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.85000" lon="100.45417">
+<name>Phu Chi Fa - Phu Chi Fa Summit Viewpoint</name>
+<desc>[Landmark] 1628m cliff-edge sunrise sea-of-mist viewpoint on the Thailand-Laos border; short walk from the parking area. Verified via Wikipedia coordinates.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+<wpt lat="19.35576" lon="100.511231">
+<name>Phu Chi Fa - Magic Mountains Cafe near Phu Langka (approx.)</name>
+<desc>[Landmark] Bonus detour: hilltop sea-of-mist sunrise cafe near Phu Langka Forest Park, worth a stop given proximity to Phu Chi Fa. APPROXIMATE LOCATION - only a single unverified listing found; treat as approximate. Verify in Google Maps before navigating.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+<wpt lat="19.179483" lon="99.885487">
+<name>Phayao - M2 Hotel Waterside Phayao</name>
+<desc>[Accommodation] 1435-2070 THB, Booking ~8.5/10. The standout lake-view pick - lake-facing rooms/terraces, pool, rooftop Atmosphere Sky Bar. Verified via business listing address (629 Moo17 Ban Tom).</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.16925057536155" lon="99.87437666300896">
+<name>Phayao - Baan Ma Grood Hotel Phayao (approx.)</name>
+<desc>[Accommodation] ~560 THB, TA 4/5, #1 of 16. Immaculate family-run guesthouse, short walk to lake, free bikes. APPROXIMATE LOCATION - could not confirm an exact pin beyond the prior anchor. Verify in Google Maps before navigating.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.1653979" lon="99.8980654">
+<name>Phayao - Kwan Phayao Lake House (approx.)</name>
+<desc>[Accommodation] ~525-600 THB. Small 6-room homestay, genuine lakefront guesthouse right on the water promenade. APPROXIMATE LOCATION - could not confirm an exact pin beyond the prior anchor. Verify in Google Maps before navigating.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.1867507" lon="99.8776991">
+<name>Phayao - ABIZZ Hotel KwanPhayao</name>
+<desc>[Accommodation] ~620 THB, Booking 8.3/10 (179 rev). Modern budget hotel in the Ban Tom lake district. Verified via Google Maps place link.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.1662129" lon="99.9094514">
+<name>Phayao - KM Kwanphayao Hotel</name>
+<desc>[Accommodation] ~475 THB, Booking 8.6/10 (41 rev). Small, good-value, strong scores relative to price, near the lake/town center. Verified via Google Maps place link.</desc>
+<type>Hotel</type>
+<sym>Lodging</sym>
+</wpt>
+<wpt lat="19.17980620096177" lon="99.88467550429914">
+<name>Phayao - So Good Phayao Restaurant</name>
+<desc>[Restaurant] TA #2 of 51 restaurants. Right on the lake, outdoor tables, live music some evenings. Verified via Wongnai listing.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.163393228763532" lon="99.89961571991444">
+<name>Phayao - Ta Kwan Coffee Shop and Restaurant Phayao</name>
+<desc>[Restaurant] TA 4.2, #7 of 40. Two-level lakefront building, uninterrupted lake views. Verified via Wongnai listing, cross-checked with TripAdvisor.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.1815722" lon="99.8829501">
+<name>Phayao - Miami Phayao Restaurant</name>
+<desc>[Restaurant] Lakefront seafood spot directly on Kwan Phayao; sunset views, live music. Verified via Google Maps place link.</desc>
+<type>Restaurant</type>
+<sym>Restaurant</sym>
+</wpt>
+<wpt lat="19.1697389" lon="99.8950155">
+<name>Phayao - The Lake Cafe Phayao</name>
+<desc>[Coffee Shop] Beside the water with a laid-back terrace; known for cheesecake and banoffee. Verified via Google Maps place link.</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.17804" lon="99.85465">
+<name>Phayao - Bunny Moon Cafe Phayao</name>
+<desc>[Coffee Shop] TA 5.0, #13 of 40. Lakefront on the western shore with a field to feed rabbits and sheep. Verified via TripAdvisor listing (GPS + plus code).</desc>
+<type>Coffee</type>
+<sym>Bar</sym>
+</wpt>
+<wpt lat="19.162944" lon="99.900113">
+<name>Phayao - Kwan Phayao Lake (Wat Tilok Aram Jetty)</name>
+<desc>[Landmark] Phayao's lakefront jetty and promenade; boats depart here to the submerged Wat Tilok Aram ruins. Verified via Wikivoyage listing coordinates.</desc>
+<type>Landmark</type>
+<sym>Scenic Area</sym>
+</wpt>
+</gpx>
